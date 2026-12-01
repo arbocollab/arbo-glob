@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.0.13 - November 24, 2026
+## v1.0.13 - December 1, 2026
 
 ### 🔧 Details
 - added `AS.mfa_required_by_workspace` ([E-0-AS-9](https://app.clickup.com/t/14zg7e2npm0)), `AS.app_mfa_enabled` ([E-0-AS-10](https://app.clickup.com/t/14zg7e2npmz)), `AS.email_setup_not_started` ([E-0-AS-11](https://app.clickup.com/t/14zg7e2npn0)) for the personal MFA choice ([CU-14zg7e2mdtw](https://app.clickup.com/t/14zg7e2mdtw))
