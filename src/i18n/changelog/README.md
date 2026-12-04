@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.14 - December 4, 2026
+
+### 🔧 Details
+- added `PPL.blocked_user_cannot_be_changed` ([E-0-PPL-6](https://app.clickup.com/t/14zg7e2qkgt)), `PPL.archived_user_cannot_be_blocked` ([E-0-PPL-7](https://app.clickup.com/t/14zg7e2qkgu))
+
 ## v1.0.13 - December 1, 2026
 
 ### 🔧 Details

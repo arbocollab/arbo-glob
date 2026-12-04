@@ -30,7 +30,7 @@ A module rule under rule 3 can share its name with a GEN rule, for example `MRC.
 
 | ClickUp | Why |
 | :- | :- |
-| Subtasks of `E-0-GEN-400` (`file_corrupted`, `query_exception`, `relation_not_found`) | They aren't validation rules, and none of them is in the JSON today. Rule 2 or 3 would give the wrong path. |
+| Subtasks of `E-0-GEN-400` (`file_corrupted`, `query_exception`, `relation_not_found`) | They aren't validation rules. `file_corrupted` is in the JSON as `GEN.validation_rules.file_corrupted` (checked December 4, 2026), but its ClickUp "Error message" is prefixed with "(FE handled)" and "(deprecated)", so don't sync it from the field as is. The other two aren't in the JSON. Ask before mapping any of them. |
 | `E-1-...` tasks, for example [E-1-GEN-403](https://app.clickup.com/t/86d4ajb1t) | They map to the same key as the matching `E-0-` task (`GEN.unauthorized`), but with different wording. What `E-1` means is unknown. |
 | Tasks with Environment "Frontend" outside "Custom Error Message", for example [E-0-GEN-408](https://app.clickup.com/t/86d1bkhdx) | `GEN.network_problem` isn't in the JSON. The same message is at `custom_default_msg.network.network_problem`. |
 
