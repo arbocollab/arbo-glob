@@ -68,7 +68,9 @@
     "invite_deleted_user": "Invitation failed. Users deleted from the workspace can't be re-invited. Please contact support.",
     "insufficient_seats": "Invitation failed. No seats remaining. Purchase seat(s) to continue.",
     "invitee_account_mismatch": "This invitation can't be used with the account you're currently signed in with.",
-    "invalid_token": "Invitation invalid. Please request a new invitation."
+    "invalid_token": "Invitation invalid. Please request a new invitation.",
+    "blocked_user_cannot_be_changed": "Update failed. Blocked users can't be changed. Unblock them first.",
+    "archived_user_cannot_be_blocked": "Block failed. This user is archived. Unarchive them first."
   },
   "TM": {
     "no_entity_to_undeploy": "Undeploy failed. No entity specified.",
