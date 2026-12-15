@@ -1,5 +1,53 @@
 # Changelog
 
+## v3.0.3 - Dec 3, 2026
+
+### 🆕 New Variables
+
+#### Base Palette
+- `--tessr-purple-100`: `#7C3AEDFF`
+- `--tessr-purple-200`: `#AE85F5FF`
+- `--tessr-purple-300`: `#F3EEFFFF`
+- `--tessr-toolbar-fimstrip-bg`: `rgba(35, 35, 35, 0.8)`
+
+### 🆕 New Tokens
+
+#### Badge (Purple)
+- `--tessr-badge-purple`: `var(--tessr-purple-100)`
+- `--tessr-badge-purple-light`: `var(--tessr-purple-300)`
+- `--tessr-badge-border-purple`: `var(--tessr-purple-100)`
+
+#### Chip Additions
+- `--tessr-chip-bg-error`: `var(--tessr-red-300)` (correctly spelled version of `--tessr-chip-bf-error`, which is kept for backward compatibility)
+- `--tessr-chip-bg-disabled`: `var(--tessr-grey-300)`
+- `--tessr-chip-fg-disabled`: `var(--tessr-grey-200)`
+- `--tessr-chip-border-focus`: `var(--tessr-blue-100)`
+- `--tessr-chip-border-focus-width`: `var(--tessr-border-1-5)`
+
+#### Card Additions (Disabled)
+- `--tessr-card-bg-disable`: `var(--tessr-grey-300)`
+- `--tessr-card-fg-disable`: `var(--tessr-grey-200)`
+
+#### Pagination
+- `--tessr-pagination-bg-default`: `var(--tessr-grey-400)`
+- `--tessr-pagination-fg-default`: `var(--tessr-text-primary)`
+
+#### Calendar (Restricted)
+- `--tessr-calendar-bg-restricted`: `var(--tessr-white)`
+- `--tessr-calendar-text-restricted`: `var(--tessr-grey-200)`
+- `--tessr-calendar-bg-hover-restricted`: `var(--tessr-orange-300)`
+- `--tessr-calendar-bg-focus-restricted`: `var(--tessr-orange-100)`
+- `--tessr-calendar-text-focus-restricted`: `var(--tessr-white)`
+
+#### Toolbar & Spinner
+- `--tessr-toolbar-fimstrip-play-bar`: `var(--tessr-orange-200)`
+- `--tessr-spinner-fg2`: `var(--tessr-grey-200)`
+
+### 📝 Modified Tokens
+
+#### Radio
+- `--tessr-radio-border-disabled`: `var(--tessr-grey-400)` → `var(--tessr-grey-300)`
+
 ## v3.0.2 - Sep 2, 2026
 
 ### 🆕 New Variables
