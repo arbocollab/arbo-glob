@@ -146,6 +146,9 @@
       "upload_limit": "Upload failed. File exceeds the maximum size."
     }
   },
+  "WRP": {
+    "wrap_up_closed": "Resource not found. Check link or try again."
+  },
   "fallback": {
     "unknownError": "An error occurred. Please try again or contact support."
   }

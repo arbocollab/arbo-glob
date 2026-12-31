@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.15 - December 21, 2026
+
+### 🔧 Details
+- added `WRP.wrap_up_closed` ([E-0-WRP-1](https://app.clickup.com/t/14zg7e2ugjk)) for the year-end wrap-up ([CU-14zg7e2t1jn](https://app.clickup.com/t/14zg7e2t1jn))
+
 ## v1.0.14 - December 4, 2026
 
 ### 🔧 Details
