@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.16 - December 28, 2026
+
+### 🔧 Details
+- added `AS.admin_cannot_disable_own_account` ([E-0-AS-13](https://app.clickup.com/t/14zg7e2x4y3)), `AS.last_active_admin_cannot_be_disabled` ([E-0-AS-14](https://app.clickup.com/t/14zg7e2x4y4)) for the admin edit guards ([CU-14zg7e2x3qh](https://app.clickup.com/t/14zg7e2x3qh))
+- added `GEN.validation_rules.no_brand_in_name` for names with the product or company name ([CU-14zg7e2xd38](https://app.clickup.com/t/14zg7e2xd38))
+
 ## v1.0.15 - December 21, 2026
 
 ### 🔧 Details

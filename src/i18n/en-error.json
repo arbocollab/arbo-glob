@@ -42,7 +42,8 @@
       "no_context_words_in_password": "Your password can't include your name, email, TESSR or words like animation.",
       "no_password_pattern": "This password is too easy to guess. Avoid patterns like 1234 or qwerty.",
       "no_repeated_password_pattern": "This password is too easy to guess. Avoid repeats like aaaa or abcabc.",
-      "file_corrupted": "File is corrupted and can't be processed."
+      "file_corrupted": "File is corrupted and can't be processed.",
+      "no_brand_in_name": "{field} must not contain the product or company name."
     }
   },
   "MRC": {
@@ -97,7 +98,9 @@
     "mfa_required_by_workspace": "Change not allowed. A workspace you're in requires {method}.",
     "app_mfa_enabled": "Authenticator app is on. Disable it to use email codes instead.",
     "email_setup_not_started": "Invalid code. Enter the setup code we emailed you.",
-    "owned_workspaces_have_members": "Deletion failed. You own workspaces that have other active members. Transfer ownership or delete each one to continue."
+    "owned_workspaces_have_members": "Deletion failed. You own workspaces that have other active members. Transfer ownership or delete each one to continue.",
+    "admin_cannot_disable_own_account": "Action not allowed. You cannot block, archive or delete your own admin account.",
+    "last_active_admin_cannot_be_disabled": "Action not allowed. The last active admin cannot be blocked, archived or deleted."
   },
   "BLN": {
     "no_license": "Subscription required. Purchase a subscription to continue.",
