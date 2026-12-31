@@ -89,6 +89,10 @@
   --tessr-timeline-bar-fg-annotation-8: #9C27B0FF;
   --tessr-timeline-bar-fg-annotation-10: #DC0073FF;
   --tessr-grey-75: #5A5A5AFF;
+  --tessr-toolbar-fimstrip-bg: rgba(35, 35, 35, 0.8);
+  --tessr-purple-300: #F3EEFFFF;
+  --tessr-purple-200: #AE85F5FF;
+  --tessr-purple-100: #7C3AEDFF;
 }
 
 /* Aliases  */
@@ -319,7 +323,7 @@
   --tessr-radio-bg-hover: var(--tessr-blue-300);
   --tessr-radio-border-selected: var(--tessr-primary);
   --tessr-radio-bg-disabled: var(--tessr-white);
-  --tessr-radio-border-disabled: var(--tessr-grey-400);
+  --tessr-radio-border-disabled: var(--tessr-grey-300);
   --tessr-radio-border-width-selected: var(--tessr-border-6);
   --tessr-text-toggle-bg-default: var(--tessr-white);
   --tessr-text-toggle-border-default: var(--tessr-primary);
@@ -447,6 +451,25 @@
   --tessr-timeline-bar-fg-annotation-5: var(--tessr-green-200);
   --tessr-timeline-bar-fg-annotation-7: var(--tessr-grey-50);
   --tessr-timeline-bar-fg-annotation-9: var(--tessr-green-100);
+  --tessr-chip-bg-error: var(--tessr-red-300);
+  --tessr-chip-bg-disabled: var(--tessr-grey-300);
+  --tessr-chip-fg-disabled: var(--tessr-grey-200);
+  --tessr-chip-border-focus: var(--tessr-blue-100);
+  --tessr-chip-border-focus-width: var(--tessr-border-1-5);
+  --tessr-card-bg-disable: var(--tessr-grey-300);
+  --tessr-card-fg-disable: var(--tessr-grey-200);
+  --tessr-badge-purple: var(--tessr-purple-100);
+  --tessr-badge-purple-light: var(--tessr-purple-300);
+  --tessr-badge-border-purple: var(--tessr-purple-100);
+  --tessr-pagination-bg-default: var(--tessr-grey-400);
+  --tessr-pagination-fg-default: var(--tessr-text-primary);
+  --tessr-calendar-bg-restricted: var(--tessr-white);
+  --tessr-calendar-text-restricted: var(--tessr-grey-200);
+  --tessr-calendar-bg-hover-restricted: var(--tessr-orange-300);
+  --tessr-calendar-bg-focus-restricted: var(--tessr-orange-100);
+  --tessr-calendar-text-focus-restricted: var(--tessr-white);
+  --tessr-toolbar-fimstrip-play-bar: var(--tessr-orange-200);
+  --tessr-spinner-fg2: var(--tessr-grey-200);
 }
 
 /* Color Styles  */

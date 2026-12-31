@@ -34,3 +34,4 @@ The module code is the third part of an error code (`E-0-<MODULE>-<n>`) and the 
 | GS | Global Search |
 | AS | Account Settings |
 | WS | Workspace |
+| NAS | Pipeline & Asset Management (NAS sync) |
