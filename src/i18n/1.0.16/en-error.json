@@ -42,7 +42,8 @@
       "no_context_words_in_password": "Your password can't include your name, email, TESSR or words like animation.",
       "no_password_pattern": "This password is too easy to guess. Avoid patterns like 1234 or qwerty.",
       "no_repeated_password_pattern": "This password is too easy to guess. Avoid repeats like aaaa or abcabc.",
-      "file_corrupted": "File is corrupted and can't be processed."
+      "file_corrupted": "File is corrupted and can't be processed.",
+      "no_brand_in_name": "{field} must not contain the product or company name."
     }
   },
   "MRC": {
